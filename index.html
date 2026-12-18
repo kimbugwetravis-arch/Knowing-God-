@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Knowing God | Digital Ministry &amp; Media Library</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#home" class="brand">
+        <span class="brand-mark">K</span>
+        <span id="siteBrandName">Knowing God</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <button class="nav-link active" data-tab="home">Home</button>
+        <button class="nav-link" data-tab="listen">Listen</button>
+        <button class="nav-link" data-tab="read">Read</button>
+        <button class="nav-link" data-tab="study">Study / Resources</button>
+        <button class="nav-link" data-tab="search">Search / Archive</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="section active">
+      <div class="hero">
+        <div class="eyebrow">Digital Teaching Ministry &amp; Media Library</div>
+        <h1>Deep-dive biblical teaching, written insights, and study guides under one roof.</h1>
+        <p id="heroDesc">Synced with your RSS feed at <strong>https://media.rss.com/the-heart/feed.xml</strong> so episodes, show notes, devotionals, and study guides live together.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-play-ep="0">▶ Play Latest Episode</button>
+          <button class="btn btn-secondary" data-go-tab="listen">Browse Podcast Hub</button>
+          <button class="btn btn-secondary" data-go-tab="read">Read Devotionals</button>
+        </div>
+        <form class="search-box">
+          <input id="heroSearchInput" type="text" class="search-input" placeholder="Search episodes, show notes, topics, or scripture..." />
+          <button type="submit" class="btn btn-secondary">Search Archive</button>
+        </form>
+        <div class="status-note" id="feedStatus">Syncing RSS feed...</div>
+      </div>
+
+      <div class="grid-2" id="homeFeatured"></div>
+
+      <footer>
+        <span>© 2026 Knowing God Digital Ministry</span>
+        <span>RSS: media.rss.com/the-heart/feed.xml</span>
+      </footer>
+    </section>
+
+    <section id="listen" class="section">
+      <div class="section-head">
+        <h2>Listen (Podcast Hub)</h2>
+        <p>Auto-synced from <strong>https://media.rss.com/the-heart/feed.xml</strong>.</p>
+        <div class="status-note" id="listenStatus">Loading episodes...</div>
+      </div>
+      <div class="filter-bar" id="listenFilters">
+        <button class="filter-pill active">All Episodes</button>
+        <button class="filter-pill">Podcast</button>
+        <button class="filter-pill">Attributes of God</button>
+        <button class="filter-pill">Doctrine</button>
+        <button class="filter-pill">Prayer</button>
+      </div>
+      <div class="grid-3" id="episodeGrid"></div>
+    </section>
+
+    <section id="read" class="section">
+      <div class="section-head">
+        <h2>Read (Articles &amp; Devotionals)</h2>
+        <p>Written theological insights, study articles, and daily reflections.</p>
+      </div>
+      <div class="grid-3" id="articleGrid"></div>
+    </section>
+
+    <section id="study" class="section">
+      <div class="section-head">
+        <h2>Study / Resources</h2>
+        <p>Downloadable PDFs, reading plans, and foundational guides.</p>
+      </div>
+      <div class="grid-3" id="resourceGrid"></div>
+    </section>
+
+    <section id="search" class="section">
+      <div class="section-head">
+        <h2>Search / Archive</h2>
+        <p>Unified search across synced podcast episodes, show notes, articles, and resources.</p>
+      </div>
+      <div class="search-box" style="margin-bottom: 24px; max-width: 100%;">
+        <input id="archiveSearchInput" type="text" class="search-input" placeholder="Search by keyword, topic, or scripture..." />
+      </div>
+      <div id="searchSummary" style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 16px;"></div>
+      <div class="grid-3" id="searchResults"></div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="readerModal">
+    <div class="modal">
+      <button class="modal-close" aria-label="Close">×</button>
+      <div class="card-meta" id="modalMeta"></div>
+      <h2 id="modalTitle"></h2>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="audio-bar">
+    <div class="audio-wrap">
+      <div class="now-playing">
+        <button class="play-btn" id="globalPlayBtn" aria-label="Play or Pause">▶</button>
+        <div>
+          <div class="track-title" id="playerTitle">Loading episode...</div>
+          <div class="track-sub" id="playerSub">The Heart · RSS Feed</div>
+        </div>
+      </div>
+      <div class="audio-controls">
+        <audio id="audioEl" controls preload="metadata"></audio>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

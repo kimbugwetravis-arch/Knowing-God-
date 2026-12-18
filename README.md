@@ -1,2 +1,6 @@
-# Knowing-God-
-Here to dive into Scripture to understand what the Word of God truly says and what it means for us as believers. "Heaven and earth will pass away, but My words will not pass away." (Matthew 24:35, NASB)   
+# Knowing God
+
+A Pen created on CodePen.
+
+Original URL: [https://codepen.io/editor/travis-kimbugwe/pen/01a28b61-ec1b-7d32-8658-efd40739a415](https://codepen.io/editor/travis-kimbugwe/pen/01a28b61-ec1b-7d32-8658-efd40739a415).
+
